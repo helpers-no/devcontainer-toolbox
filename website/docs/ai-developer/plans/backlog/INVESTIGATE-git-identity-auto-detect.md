@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: git-identity-auto-detect
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Auto-Detect Git Identity from Host
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Automatically detect the developer's git name and email from the host machine so the devcontainer never shows `vscode@localhost`.
 

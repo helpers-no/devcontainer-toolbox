@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: host-identity-and-template-defaults
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Host Identity Capture and Template Defaults
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Make a freshly-cloned project Just Work — `clone → install.sh → open in VS Code → dev-template <id> → dev-template-configure` should produce a working app with database, K8s namespace, and secret all named after the repo, **with zero file editing required**.
 

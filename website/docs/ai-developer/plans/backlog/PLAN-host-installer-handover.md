@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: host-installer-handover
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Plan: DCT's Side of the Host Installer Split
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: A non-developer gets from DCT's website to a running devcontainer with **one command**, while DCT itself never installs host software.
 

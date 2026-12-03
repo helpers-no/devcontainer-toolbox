@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: image-retention
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Container Image Retention Policy
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Automatically delete old container image versions from ghcr.io, keeping only the N most recent.
 

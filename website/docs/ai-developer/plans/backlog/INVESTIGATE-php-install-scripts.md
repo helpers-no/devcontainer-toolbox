@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: php-install-scripts
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: PHP Install Scripts — Split and Fix Instructions
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Fix two problems with PHP tool installation: (1) no simple PHP-only install script exists, and (2) the Laravel install script gives instructions that don't work.
 

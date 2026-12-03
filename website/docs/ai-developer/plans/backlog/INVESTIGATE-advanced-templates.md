@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: advanced-templates
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Advanced Templates with Backend Dependencies
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Determine how templates should handle backend service dependencies (databases, APIs, CMS) in a UIS/Kubernetes environment.
 

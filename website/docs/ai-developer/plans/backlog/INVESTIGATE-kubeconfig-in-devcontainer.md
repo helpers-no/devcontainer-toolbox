@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: kubeconfig-in-devcontainer
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Kubeconfig Access Inside Devcontainer
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Give developers seamless access to their host's Kubernetes clusters from inside the devcontainer, without manual file copying.
 

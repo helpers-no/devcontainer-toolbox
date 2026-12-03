@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: template-quickstart-block
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: `quickstart` block in template-info.yaml
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Make `dev-template <id>`'s "Next steps" output show concrete, runnable commands so the user can see the project working without reading the README first. Each template provides its own quickstart commands via a new `quickstart` block in `template-info.yaml`.
 

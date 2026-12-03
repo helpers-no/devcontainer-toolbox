@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: outdated-software-versions
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Outdated Software Versions in DCT Base Image
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Audit all software in the DCT base image (`image/Dockerfile`), identify outdated versions, assess upgrade risks, and create a plan to bring everything current.
 

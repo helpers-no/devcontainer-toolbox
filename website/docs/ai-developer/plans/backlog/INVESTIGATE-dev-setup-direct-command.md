@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: dev-setup-direct-command
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: dev-setup Direct Script Execution
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Allow `dev-setup` to accept a script ID as a parameter to run a script directly without navigating the interactive menu.
 
