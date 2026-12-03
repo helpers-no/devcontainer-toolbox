@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: otel-auto-identity
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Auto-Detect OTel Developer Identity
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Auto-detect the developer identity for OTel telemetry instead of requiring manual configuration via `generate-devcontainer-identity.sh`.
 

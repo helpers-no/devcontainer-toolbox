@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: fix-windows-quickstart
+status: active
+owner: devcontainer-toolbox
+---
+
 # Fix: Windows Quick Start Does Not Work
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Active
 
 **Goal**: A Windows user who follows the Quick Start on [dct.sovereignsky.no/docs](https://dct.sovereignsky.no/docs/) gets a running devcontainer.
 

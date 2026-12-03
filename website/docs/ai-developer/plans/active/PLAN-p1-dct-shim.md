@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: p1-dct-shim
+status: active
+owner: devcontainer-toolbox
+---
+
 # Plan: Phase 1 DCT Work — uis Shim + Namespace/Secret Flags
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Active
 
 **Goal**: Ship DCT's two Phase 1 items from `INVESTIGATE-improve-template-docs-with-services.md`: (1.8) the `uis` shim that lets users type bare `uis ...` commands inside DCT, and (1.9) updates to `dev-template-configure` to pass `--namespace` and `--secret-name-prefix` to UIS.
 

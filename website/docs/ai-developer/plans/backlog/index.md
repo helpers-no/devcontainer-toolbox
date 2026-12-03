@@ -15,7 +15,6 @@ in progress.
 | Item | What it does | Priority |
 |---|---|---|
 | [PLAN-host-installer-handover](PLAN-host-installer-handover.md) | DCT's side of the host-installer split: host requirements page, admin-free callable `install.ps1`/`install.sh`, plain-language handover | High |
-| [PLAN-finish-move-to-helpers-no](PLAN-finish-move-to-helpers-no.md) | Leftovers of the terchris → helpers-no move: fork network reversed, old image deleted (phases 1–2 done) | — |
 | [INVESTIGATE-outdated-software-versions](INVESTIGATE-outdated-software-versions.md) | Decide how the base image pins or tracks Node and other bundled software versions | — |
 | [INVESTIGATE-image-retention](INVESTIGATE-image-retention.md) | Retention policy for the image tags every release pushes to ghcr.io | — |
 | [PLAN-windows-testing](PLAN-windows-testing.md) | Validate DCT on Windows; it has only been tested on macOS | — |

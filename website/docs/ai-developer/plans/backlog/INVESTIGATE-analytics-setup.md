@@ -1,10 +1,18 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: analytics-setup
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Feature: Analytics Setup (Umami)
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
 
-## Status: Draft (Definition Incomplete)
+*Status note:* Draft (Definition Incomplete)
 
 **Goal**: Add privacy-friendly analytics to track website usage without cookies or GDPR concerns.
 

@@ -1,10 +1,17 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: finish-move-to-helpers-no
+status: active
+owner: devcontainer-toolbox
+started: 2026-12-03
+---
+
 # Plan: Finish the Move from terchris to helpers-no
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: `helpers-no/devcontainer-toolbox` is the only home of DCT: the repo, the image, and the fork network.
 

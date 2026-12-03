@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: dct-init-command
+status: active
+owner: devcontainer-toolbox
+---
+
 # Plan: `dct-init` — One Command to Set Up Any Project Folder
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Active
 
 **Goal**: After the first install, a user sets up any new project folder by typing **`dct-init`** in it, on every machine: Windows or Mac, managed or unmanaged.
 

@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: investigation
+ref: simplify-initial-dct-experience
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Investigate: Simplify Initial DCT Experience
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Make the first-time experience of using devcontainer-toolbox simpler and more guided.
 

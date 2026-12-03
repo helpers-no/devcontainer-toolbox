@@ -1,10 +1,16 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: windows-testing
+status: backlog
+owner: devcontainer-toolbox
+---
+
 # Plan: Windows Platform Testing
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Backlog
 
 **Goal**: Verify that all DCT features work correctly on a Windows host with Docker Desktop (or Rancher Desktop) + WSL2.
 

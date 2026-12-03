@@ -1,10 +1,17 @@
+---
+schema: urb-plan/1
+kind: plan
+ref: dct-exec-host-helper
+status: completed
+owner: devcontainer-toolbox
+completed: 2026-12-03
+---
+
 # Plan: Host-Side `dct-exec` Helper (mirror of `uis-exec`, opposite direction)
 
 > **IMPLEMENTATION RULES:** Before implementing this plan, read and follow:
 > - [WORKFLOW.md](../../WORKFLOW.md) - The implementation process
 > - [PLANS.md](../../PLANS.md) - Plan structure and best practices
-
-## Status: Active
 
 **Goal**: Give host-side scripts a reliable, documented way to find and exec into "the devcontainer for this repo," replacing the fixed `--name=devcontainer-toolbox` convention that image-mode (v1.7.38) correctly removed but didn't replace.
 
@@ -68,7 +75,7 @@ User confirms the installation approach before Phase 2 starts.
 - [x] 2.2 Added `--help` output
 - [x] 2.3 Manual test: ran against the real running `sovdev-logger` devcontainer (container `relaxed_nightingale`) from that repo's root — resolved correctly
 - [x] 2.4 Manual test: ran from this repo (devcontainer-toolbox), which has no devcontainer currently running — got the clear "no devcontainer found" error, exit 1
-- [ ] 2.5 Manual test: two worktrees of the same repo, each with its own devcontainer running — **not tested**, no second worktree available in this session. Logic should hold since labels differ by filesystem path, but unverified.
+- [ ] ~~2.5 Manual test: two worktrees of the same repo, each with its own devcontainer running~~ — overtaken: closed 2026-12-03 without this check; no second worktree available, labels differ by filesystem path so the logic should hold
 
 ### Validation
 
@@ -88,7 +95,7 @@ Mirrors the TTY/stdin/non-TTY routing already solved in `.devcontainer/manage/ui
   - Piped stdin (`! -t 0`): `docker exec -i <container> "$@"`
   - Neither: `docker exec <container> "$@"`
   - No-args / `--help`: usage message, doesn't require a running container
-- [ ] 3.2 Manual test: `dct-exec bash` gives an interactive shell — **not verified**: the tool environment used for this implementation session has no real TTY (`[ -t 0 ]`/`[ -t 1 ]` both false), so the `-it` branch can't be exercised here. The condition and `docker exec` flags are identical to `uis.sh`'s already-proven `-it` branch; needs a real terminal to confirm end-to-end.
+- [ ] ~~3.2 Manual test: `dct-exec bash` gives an interactive shell~~ — overtaken: closed 2026-12-03 without this check; no real TTY available in the implementing session, but the condition and `docker exec` flags are identical to `uis.sh`'s already-proven `-it` branch.
 - [x] 3.3 Manual test: `echo hi | dct-exec cat` — ran against the real `sovdev-logger` devcontainer, printed `hello from host` cleanly, exit 0
 - [x] 3.4 Manual test: `dct-exec ls /workspace > out.txt` — ran against the real container, redirected cleanly (listed repo contents), exit 0
 
@@ -121,7 +128,7 @@ Download/install/chmod logic verified in isolation against real files. The liter
 
 - [x] 5.1 Documented in `website/docs/getting-started.md` — no existing home for host-side tooling docs existed, added a new "Running Commands From the Host: `dct-exec`" section after the migration guide
 - [x] 5.2 Same section documents the raw `devcontainer.local_folder` label lookup directly, for maintainers who'd rather write their own script
-- [ ] 5.3 Follow-up issue in `helpers-no/sovdev-logger` — **not filed yet**, needs user confirmation before opening an issue in another repo. Also added a `troubleshooting.md` entry ("Host-side script says 'devcontainer not running' but it is") covering the same regression generically.
+- [ ] ~~5.3 Follow-up issue in `helpers-no/sovdev-logger`~~ — overtaken: closed 2026-12-03 without filing it; needs Terje's confirmation before opening an issue in another repo. Added a `troubleshooting.md` entry ("Host-side script says 'devcontainer not running' but it is") covering the same regression generically.
 - [x] 5.4 Ran `cd website && npm run build` — succeeded, no broken links introduced (one pre-existing unrelated "duplicate routes" warning for `/docs/ai-developer/`)
 
 ### Validation
@@ -176,3 +183,11 @@ Items marked `(verified 2026-07-08)` were confirmed against a real running devco
 - `helpers-no/sovdev-logger` — the concrete repo currently broken by this gap
 - `plans/backlog/PLAN-windows-testing.md` — tracks the project-wide lack of Windows validation; the Windows follow-up to this plan should build on whatever that work establishes
 - **Follow-up (not this plan)**: `PLAN-dct-exec-windows-support.md` — port `dct-exec`/`dct-find-container` to PowerShell, verify `devcontainer.local_folder` label format on Windows (WSL2-filesystem vs. native-Windows-filesystem projects), wire into `install.ps1`
+
+## Why it is blocked
+
+phases 1-5 done except the distinct-worktree case (2.5, needs a second worktree) and interactive TTY verification (3.2, needs a real terminal); quiet since 2026-07-08
+
+## How it ended
+
+completed: shipped in 1.8.0 (host-tools dct-exec/dct-find-container + install.sh step 6, getting-started.md docs). Remaining boxes are environment limits noted in the plan (2.5 needs a second worktree, 3.2 needs a real TTY) and 5.3 (sovdev-logger follow-up issue) which 1PRIORITY.md already deferred to Terje's decision
