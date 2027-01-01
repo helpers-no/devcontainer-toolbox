@@ -87,7 +87,7 @@ The plan is a markdown file. Edit it if something's wrong. Only after you approv
 **They create documentation.** Completed plans show what was implemented and why.
 :::
 
-Learn more: [Creating Plans](PLANS)
+Learn more: [Creating Plans](URB-PLANS)
 
 ---
 
@@ -163,6 +163,6 @@ Then tell it what you want to build. It will create a plan for your review.
 
 ## Next Steps
 
-- [Workflow](WORKFLOW) - The full flow from idea to implementation
-- [Creating Plans](PLANS) - Plan templates and best practices
+- [Workflow](URB-WORKFLOW) - The full flow from idea to implementation
+- [Creating Plans](URB-PLANS) - Plan templates and best practices
 - [Claude Code Tool](../tools/ai-machine-learning/ai-claudecode) - Installation and configuration details
