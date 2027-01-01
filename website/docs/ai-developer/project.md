@@ -7,9 +7,9 @@ sidebar_position: 2
 
 # project-devcontainer-toolbox
 
-The authoritative description of **this** repository. Framework docs (`WORKFLOW.md`, `PLANS.md`,
-`GIT.md`, …) are copied unmodified from the fleet template and yield to this file when they
-disagree.
+The authoritative description of **this** repository. Framework docs (`URB-WORKFLOW.md`,
+`URB-PLANS.md`, `URB-GIT.md`, …) are copied unmodified from the fleet template and yield to this
+file when they disagree.
 
 ## What this repo is
 
@@ -78,13 +78,13 @@ docs after a merge ([CI/CD pipeline](../contributors/architecture/ci-pipeline.md
 ## Git host
 
 GitHub. `origin` is `https://github.com/helpers-no/devcontainer-toolbox`. The `gh` operations in
-[GIT.md](GIT.md) apply; [AZURE-DEVOPS.md](AZURE-DEVOPS.md) does not.
+[URB-GIT.md](URB-GIT.md) apply; Azure DevOps operations do not.
 
 ## Devcontainer
 
-[DEVCONTAINER.md](DEVCONTAINER.md) applies. This repo is also the product it describes: DCT is
-developed inside DCT, so a change to the image or to `.devcontainer/` affects the environment you
-are working in only after a rebuild.
+A devcontainer applies (see "Commands" above: run inside it, repo mounted at `/workspace`). This
+repo is also the product it describes: DCT is developed inside DCT, so a change to the image or to
+`.devcontainer/` affects the environment you are working in only after a rebuild.
 
 ## Contracts (non-negotiable)
 

@@ -1,0 +1,13 @@
+# Written by `urb project-setup`: which shared pages this project was given. It tells a page as it was given from one that was
+# changed here. Don't edit it.
+schema: urb-pages/1
+from: "terchris/urb-agents"
+version: "d1ee27f7"
+pages:
+  URB-COORDINATION.md: cc53dfa79479bf41f0a42300299247fef4ab8fb3105ef6977db96cb3ad28f578
+  URB-GIT.md: a5da8e9862994669c9317684b5278543c49e3da64cbcdfe68f3f982fb6b3512f
+  URB-PLANS.md: fe88be036e3e4d85fa97e505c6205b43449f8ac65e8091d85028f7af84392f2c
+  URB-README.md: 7dda97e0ea07cd51b571a1e5440c9646620a20ba2770e1ed8dcba7b7ee24fea9
+  URB-SECURITY.md: eae6ac4ff846b2cdbc51855e27539c87cba7ff86e52c61dfc5b54177b33c6b00
+  URB-VERIFICATION.md: 459623e5b46b460214ad834ba2fd275ba305a84388256255976c259eb31b96db
+  URB-WORKFLOW.md: 21cd69dcbb0c0bc5e9013b8476bc25ebd4c00c6b8ae05764a24c7af99a75f622

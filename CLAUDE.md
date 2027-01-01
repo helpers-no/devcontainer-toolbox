@@ -4,39 +4,36 @@ Project-specific instructions for Claude Code when working on devcontainer-toolb
 
 ## Start Here
 
-1. `website/docs/ai-developer/project-devcontainer-toolbox.md` — the authoritative description of this repo and its non-negotiable contracts. Read it first.
-2. `website/docs/ai-developer/README.md` — how the AI-developer system works and the full reading order.
+1. `website/docs/ai-developer/project.md` — the authoritative description of this repo and its non-negotiable contracts. Read it first.
+2. `website/docs/ai-developer/URB-README.md` — how the AI-developer system works and the full reading order.
 3. `website/docs/ai-developer/plans/backlog/1PRIORITY.md` — what to do next. Keep it true on a change.
 
-**Fleet coordination is not in this repo.** The protocol lives in `terchris/urb-agents` (`protocol/communication.md`), read remotely: do not clone urb-agents and do not copy `protocol/` here. The inbox is a query: `~/.local/bin/urb inbox --id devcontainer-toolbox`. See `website/docs/ai-developer/COORDINATION.md`. There is no file bus (`talk/`, `TALK.md`, `mailboxes/` are retired).
+**Fleet coordination is not in this repo.** The protocol lives in `terchris/urb-agents` (`protocol/communication.md`), read remotely: do not clone urb-agents and do not copy `protocol/` here. The inbox is a query: `~/.local/bin/urb inbox --id devcontainer-toolbox`. See `website/docs/ai-developer/URB-COORDINATION.md`. There is no file bus (`talk/`, `TALK.md`, `mailboxes/` are retired).
 
 ## Plan Workflow
 
-**BEFORE implementing any plan, read these files for context:**
-- `website/docs/ai-developer/PLANS.md` - Plan structure, templates, and best practices
-- `website/docs/ai-developer/WORKFLOW.md` - Implementation workflow and process
+This repo has taken the `urb plan` commands on (`website/docs/ai-developer/plans/plan-rules.yaml`). Before implementing any plan, read:
+- `website/docs/ai-developer/URB-PLANS.md` - plan structure, investigation stages, every `urb plan` command
+- `website/docs/ai-developer/URB-WORKFLOW.md` - "The rules, in half a page", and the full flow
 - `website/docs/ai-developer/CREATING-SCRIPTS.md` - Script conventions and metadata format
 
 When implementing a plan from `website/docs/ai-developer/plans/`:
 
 1. **Read the full plan first** - understand all phases before starting
-2. **Work phase by phase** - never skip ahead
-3. **Update the plan file as you go:**
-   - Mark current phase: `## Phase N: Name — IN PROGRESS`
-   - Check off completed tasks: `- [x] Task description`
-   - Mark finished phases: `## Phase N: Name — ✅ DONE`
-4. **Stop after each phase** - ask user: "Phase N complete. Does this look good to continue?"
-5. **Wait for user confirmation** before starting the next phase
+2. **`urb plan start <name>`** before the first change - never work from `backlog/`
+3. **Work phase by phase** - never skip ahead
+4. **`urb plan tick <name> <box number>`** as each task is done - never edit a plan's status or move its file by hand
+5. **After each phase, say what was done and go on to the next** - stop only for a question the plan does not settle and only the user can answer (approving the plan approves its phases)
+6. **`urb plan check`, then `urb plan close <name> --reason "<how it ended>"`** when the plan is done
 
 ## Creating Plans
 
 When user requests a new feature or fix:
 
-1. Read `website/docs/ai-developer/PLANS.md` for templates and structure
-2. Create plan file in `website/docs/ai-developer/plans/backlog/`
-3. Ask user to review the plan before implementing
-4. When user approves, ask: "Do you want to work on a feature branch? (recommended)"
-5. Only move to `active/` after user approves
+1. `urb plan new investigation "<the question>"` when the approach is unclear, or `urb plan new plan "<what it delivers>"` when it is clear
+2. Ask user to review the plan before implementing
+3. When user approves, ask: "Do you want to work on a feature branch? (recommended)"
+4. **`urb plan start <name>`** only after user approves
 
 ## Git Workflow (MANDATORY)
 
